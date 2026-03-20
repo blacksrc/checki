@@ -53,7 +53,7 @@ If URL is omitted, you'll be prompted interactively.
 | `--tui` | Launch the TUI dashboard | — |
 | `-c, --count <N>` | Consecutive successes required | `5` |
 | `-t, --timeout <SECS>` | Timeout per request in seconds | `5` |
-| `-d, --delay <SECS>` | Delay between requests in seconds | `30` |
+| `-d, --delay <SECS>` | Delay between requests in seconds | `3` |
 | `-s, --search <TEXT>` | Require this text in the response body | — |
 | `--no-sound` | Disable alert sound | — |
 | `--no-notify` | Disable desktop notification | — |
